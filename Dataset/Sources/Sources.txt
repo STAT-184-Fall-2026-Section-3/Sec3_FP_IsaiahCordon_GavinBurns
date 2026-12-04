@@ -1,0 +1,3 @@
+/data/games-index.csv -> https://thegamecensus.com/data
+
+steamspy_insights.zi -> https://github.com/NewbieIndieGameDev/steam-insights/tree/main
